@@ -1,5 +1,5 @@
 ---
-title: My first git repo
+title: My first git repo (conflict_test branch)
 author: Chaeeun Kim
 output: github_document
 ---
